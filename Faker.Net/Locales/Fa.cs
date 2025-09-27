@@ -1,7 +1,16 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
+    internal abstract class LocaleBase
+    {
+        public virtual string Title { get; }
+        public virtual string[] FirstName { get; }
+        public virtual string[] LastName { get; }
+        public virtual string[] NamePrefix { get; }
+        public virtual string[] NameFormat { get; }
+    }
+
     [Locale(LocaleType.fa)]
-    internal class Fa : En
+    internal class Fa : LocaleBase
     {
         public override string Title { get { return "Farsi"; } }
 
@@ -10,7 +19,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "آبان دخت",
                                     "آبتین",
                                     "آتوسا",
@@ -732,7 +741,7 @@
                                     "یاور",
                                     "یزدان",
                                     "یگانه",
-                                    "یوشیتا"           
+                                    "یوشیتا"
                 };
             }
         }
@@ -741,7 +750,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "عارف",
                                     "عاشوری",
                                     "عالی",
@@ -885,7 +894,7 @@
                                     "یاحقی",
                                     "یادگار",
                                     "یثربی",
-                                    "یلدا"            
+                                    "یلدا"
                 };
             }
         }
@@ -894,10 +903,10 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "آقای",
                                     "خانم",
-                                    "دکتر"            
+                                    "دکتر"
                 };
             }
         }
@@ -906,9 +915,9 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "{0.8}{FirstName} {LastName}",
-                                    "#{NamePrefix} @{Name.GetFirstName} @{Name.GetLastName}"         
+                                    "#{NamePrefix} @{Name.GetFirstName} @{Name.GetLastName}"
                 };
             }
         }

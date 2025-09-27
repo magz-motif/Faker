@@ -1,4 +1,4 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.en_AU)]
     internal class En_Au : En
@@ -580,7 +580,7 @@
             }
         }
 
-        public override string[] StreetSuffix
+        public string[] StreetSuffix
         {
             get
             {

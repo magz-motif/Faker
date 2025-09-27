@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Drawing;
 using System.Linq;
-using System.Web.Security;
+using System.Text;
 using Faker.Random;
 
 namespace Faker
@@ -19,7 +19,31 @@ namespace Faker
         public virtual string GetPassword() { return this.GetPassword(15); }
         public virtual string GetPassword(int length)
         {
-            return Membership.GeneratePassword(length, length >> 2);
+            const string lowercaseChars = "abcdefghijklmnopqrstuvwxyz";
+            const string uppercaseChars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+            const string numericChars = "0123456789";
+            const string specialChars = "!@#$%^&*()-_=+[]{}|;:,.<>?";
+
+            var availableChars = lowercaseChars + uppercaseChars + numericChars + specialChars;
+            var nonAlphaNumCount = length >> 2; // Same logic as the original: length/4
+
+            var systemRandom = new System.Random();
+            var result = new StringBuilder(length);
+
+            // Ensure we have some non-alphanumeric characters
+            for (int i = 0; i < nonAlphaNumCount; i++)
+            {
+                result.Append(specialChars[systemRandom.Next(specialChars.Length)]);
+            }
+
+            // Fill the rest with random characters
+            for (int i = nonAlphaNumCount; i < length; i++)
+            {
+                result.Append(availableChars[systemRandom.Next(availableChars.Length)]);
+            }
+
+            // Shuffle the result for better randomness
+            return new string(result.ToString().OrderBy(c => systemRandom.Next()).ToArray());
         }
 
         public virtual string GetAvatarURL()
@@ -92,7 +116,7 @@ namespace Faker
         {
             return Selector.GetRandomItemFromList(locale.DomainSuffix);
         }
-        
+
         private string randInt(int minValue, int maxValue)
         {
             return RandomProxy.Next(minValue, maxValue).ToString();

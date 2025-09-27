@@ -1,5 +1,7 @@
-﻿using Faker.Locales;
+using Faker.Locales;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
+using System.Reflection;
 
 namespace Faker.Net.Test.LocaleTest
 {
@@ -9,7 +11,12 @@ namespace Faker.Net.Test.LocaleTest
         [TestMethod]
         public void TestCreate()
         {
-            Assert.AreEqual(typeof(En), LocaleFactory.Create(LocaleType.en).GetType());
+            // Use reflection to access internal LocaleFactory class
+            Type localeFactoryType = typeof(En).Assembly.GetType("Faker.Locales.LocaleFactory");
+            MethodInfo createMethod = localeFactoryType.GetMethod("Create", BindingFlags.Public | BindingFlags.Static);
+
+            var locale = createMethod.Invoke(null, new object[] { LocaleType.en });
+            Assert.AreEqual(typeof(En), locale.GetType());
         }
     }
 }

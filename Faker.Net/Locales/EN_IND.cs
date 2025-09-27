@@ -1,4 +1,4 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.en_IND)]
     internal class EN_IND : En
@@ -956,7 +956,7 @@
             }
         }
 
-        public override string[] FreeEmailDomain
+        public new string[] FreeEmailDomain
         {
             get
             {

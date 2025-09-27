@@ -1,20 +1,20 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.fr)]
-    internal class Fr : En
+    internal class Fr
     {
-        public override string Title { get { return "French"; } }
+        public string Title { get { return "French"; } }
 
         #region Address
-        public override string[] BuildingNumberFormat
+        public string[] BuildingNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "####",
                                     "###",
                                     "##",
-                                    "#"            
+                                    "#"
                 };
             }
         }
@@ -23,7 +23,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Allée, Voie",
                                     "Rue",
                                     "Avenue",
@@ -31,37 +31,37 @@
                                     "Quai",
                                     "Passage",
                                     "Impasse",
-                                    "Place"            
+                                    "Place"
                 };
             }
         }
 
-        public override string[] SecondaryStreetNameFormat
+        public string[] SecondaryStreetNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Apt. ###",
-                                "# étage"         
+                                "# étage"
                 };
             }
         }
 
-        public override string[] PostCode
+        public string[] PostCode
         {
             get
             {
-                return new[] { 
-                                    "#####"         
+                return new[] {
+                                    "#####"
                 };
             }
         }
 
-        public override string[] State
+        public string[] State
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Alsace",
                                     "Aquitaine",
                                     "Auvergne",
@@ -83,7 +83,7 @@
                                     "Picardie",
                                     "Poitou-Charentes",
                                     "Provence-Alpes-Côte d'Azur",
-                                    "Rhône-Alpes"         
+                                    "Rhône-Alpes"
                 };
             }
         }
@@ -92,7 +92,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Paris",
                                 "Marseille",
                                 "Lyon",
@@ -192,12 +192,12 @@
                                 "Villejuif",
                                 "Hyères",
                                 "Beauvais",
-                                "Cholet"           
+                                "Cholet"
                 };
             }
         }
 
-        public override string[] CityNameFormat
+        public string[] CityNameFormat
         {
             get
             {
@@ -205,11 +205,11 @@
             }
         }
 
-        public override string[] StreetSuffix
+        public string[] StreetSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "de l'Abbaye",
                                     "Adolphe Mille",
                                     "d'Alésia",
@@ -279,7 +279,7 @@
             }
         }
 
-        public override string[] StreetNameFormat
+        public string[] StreetNameFormat
         {
             get
             {
@@ -287,7 +287,7 @@
             }
         }
 
-        public override string[] StreetAddressFormat
+        public string[] StreetAddressFormat
         {
             get
             {
@@ -297,11 +297,11 @@
         #endregion
 
         #region Company
-        public override string[] CompanySuffix
+        public string[] CompanySuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                     "SARL",
                     "SA",
                     "EURL",
@@ -313,11 +313,11 @@
             }
         }
 
-        public override string[] CompanyAdjective
+        public string[] CompanyAdjective
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "Adaptive",
                                   "Advanced",
                                   "Ameliorated",
@@ -417,16 +417,16 @@
                                   "Versatile",
                                   "Virtual",
                                   "Visionary",
-                                  "Vision-oriented"      
+                                  "Vision-oriented"
                 };
             }
         }
 
-        public override string[] CompanyDescriptor
+        public string[] CompanyDescriptor
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "24 hour",
                                   "24/7",
                                   "3rd generation",
@@ -527,16 +527,16 @@
                                   "well-modulated",
                                   "zero administration",
                                   "zero defect",
-                                  "zero tolerance"       
+                                  "zero tolerance"
                 };
             }
         }
 
-        public override string[] CompanyNoun
+        public string[] CompanyNoun
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "ability",
                                   "access",
                                   "adapter",
@@ -640,59 +640,59 @@
                                   "toolset",
                                   "utilisation",
                                   "website",
-                                  "workforce"       
+                                  "workforce"
                 };
             }
         }
 
-        public override string[] CompanyNameFormat
+        public string[] CompanyNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "@{Name.GetLastName} #{CompanySuffix}",
-                                   "@{Name.GetLastName} et @{Name.GetLastName}"      
+                                   "@{Name.GetLastName} et @{Name.GetLastName}"
                 };
             }
         }
         #endregion
 
         #region Internet
-        public override string[] FreeEmailDomain
+        public string[] FreeEmailDomain
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "gmail.com",
                                     "yahoo.fr",
-                                    "hotmail.fr"     
+                                    "hotmail.fr"
                 };
             }
         }
 
-        public override string[] DomainSuffix
+        public string[] DomainSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                        "com",
                                         "fr",
                                         "eu",
                                         "info",
                                         "name",
                                         "net",
-                                        "org"       
+                                        "org"
                 };
             }
         }
         #endregion
 
         #region Name
-        public override string[] FirstName
+        public string[] FirstName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Enzo",
                                 "Lucas",
                                 "Mathis",
@@ -786,11 +786,11 @@
             }
         }
 
-        public override string[] LastName
+        public string[] LastName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Martin",
                                 "Bernard",
                                 "Dubois",
@@ -945,11 +945,11 @@
             }
         }
 
-        public override string[] NamePrefix
+        public string[] NamePrefix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "M",
                                     "Mme",
                                     "Mlle",
@@ -959,24 +959,24 @@
             }
         }
 
-        public override string[] NameFormat
+        public string[] NameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "{0.8}{FirstName} {LastName}",
-                                    "#{NamePrefix} {FirstName} {LastName}"                                    
-                };  
+                                    "#{NamePrefix} {FirstName} {LastName}"
+                };
             }
         }
         #endregion
 
         #region Phone Number
-        public override string[] PhoneNumberFormat
+        public string[] PhoneNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "01########",
                                     "02########",
                                     "03########",

@@ -1,4 +1,4 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.ko)]
     internal class Ko : En
@@ -156,7 +156,7 @@
             }
         }
 
-        public override string[] StreetSuffix
+        public new string[] StreetSuffix
         {
             get
             {
@@ -171,7 +171,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                     "#{StreetRoot}#{StreetSuffix}"
                                          };
             }
@@ -191,7 +191,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "0#-#####-####",
                                     "0##-###-####",
                                     "0##-####-####"
@@ -205,7 +205,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "연구소",
                                     "게임즈",
                                     "그룹",
@@ -239,11 +239,11 @@
         #endregion
 
         #region Internet
-        public override string[] FreeEmailDomain
+        public new string[] FreeEmailDomain
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "gmail.com",
                                     "yahoo.co.kr",
                                     "hanmail.net",
@@ -256,7 +256,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "co.kr",
                                     "com",
                                     "biz",
@@ -275,7 +275,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "국가는",
                                 "법률이",
                                 "정하는",
@@ -414,7 +414,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "서연",
                                     "민서",
                                     "서현",
@@ -444,7 +444,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "김",
                                     "이",
                                     "박",

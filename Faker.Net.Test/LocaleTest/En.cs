@@ -1,4 +1,6 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
+using System.Reflection;
 
 namespace Faker.Net.Test.LocaleTest
 {
@@ -8,9 +10,16 @@ namespace Faker.Net.Test.LocaleTest
         [TestMethod]
         public void TestCurrencyRead()
         {
-            Locales.En en = new Locales.En();
-            var dic = en.Currency;
-            dynamic result = dic["UAE Dirham"];
+            // Use reflection to create instance of internal class
+            Type enType = Type.GetType("Faker.Locales.En, Faker.Net");
+            object en = Activator.CreateInstance(enType);
+
+            // Get Currency property
+            PropertyInfo currencyProperty = enType.GetProperty("Currency");
+            var dic = currencyProperty.GetValue(en);
+
+            // Access dictionary value
+            dynamic result = ((dynamic)dic)["UAE Dirham"];
             Assert.AreEqual("AED", result["code"]);
         }
     }
