@@ -1,12 +1,12 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.ko)]
-    internal class Ko : En
+    internal class Ko
     {
-        public override string Title { get { return "Korean"; } }
+        public virtual string Title { get { return "Korean"; } }
 
         #region Address
-        public override string[] PostCode
+        public virtual string[] PostCode
         {
             get
             {
@@ -15,7 +15,7 @@
             }
         }
 
-        public override string[] State
+        public virtual string[] State
         {
             get
             {
@@ -39,7 +39,7 @@
             }
         }
 
-        public override string[] StateAbbr
+        public virtual string[] StateAbbr
         {
             get
             {
@@ -63,7 +63,7 @@
             }
         }
 
-        public override string[] CitySuffix
+        public virtual string[] CitySuffix
         {
             get
             {
@@ -110,7 +110,7 @@
             }
         }
 
-        public override string[] CityNameFormat
+        public virtual string[] CityNameFormat
         {
             get
             {
@@ -156,7 +156,7 @@
             }
         }
 
-        public override string[] StreetSuffix
+        public virtual string[] StreetSuffix
         {
             get
             {
@@ -167,17 +167,17 @@
             }
         }
 
-        public override string[] StreetNameFormat
+        public virtual string[] StreetNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                     "#{StreetRoot}#{StreetSuffix}"
                                          };
             }
         }
 
-        public override bool HasFullStreetAddress
+        public virtual bool HasFullStreetAddress
         {
             get
             {
@@ -187,11 +187,11 @@
         #endregion
 
         #region Phone Number
-        public override string[] PhoneNumberFormat
+        public virtual string[] PhoneNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "0#-#####-####",
                                     "0##-###-####",
                                     "0##-####-####"
@@ -201,11 +201,11 @@
         #endregion
 
         #region Company
-        public override string[] CompanySuffix
+        public virtual string[] CompanySuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "연구소",
                                     "게임즈",
                                     "그룹",
@@ -227,7 +227,7 @@
             }
         }
 
-        public override string[] CompanyNameFormat
+        public virtual string[] CompanyNameFormat
         {
             get
             {
@@ -239,11 +239,11 @@
         #endregion
 
         #region Internet
-        public override string[] FreeEmailDomain
+        public virtual string[] FreeEmailDomain
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "gmail.com",
                                     "yahoo.co.kr",
                                     "hanmail.net",
@@ -252,11 +252,11 @@
             }
         }
 
-        public override string[] DomainSuffix
+        public virtual string[] DomainSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "co.kr",
                                     "com",
                                     "biz",
@@ -271,11 +271,11 @@
         #endregion
 
         #region Lorem
-        public override string[] LoremWord
+        public virtual string[] LoremWord
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "국가는",
                                 "법률이",
                                 "정하는",
@@ -410,11 +410,11 @@
         #endregion
 
         #region Name
-        public override string[] FirstName
+        public virtual string[] FirstName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "서연",
                                     "민서",
                                     "서현",
@@ -440,11 +440,11 @@
             }
         }
 
-        public override string[] LastName
+        public virtual string[] LastName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "김",
                                     "이",
                                     "박",
@@ -469,7 +469,7 @@
             }
         }
 
-        public override string[] NameFormat
+        public virtual string[] NameFormat
         {
             get
             {

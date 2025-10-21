@@ -1,9 +1,9 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.en_GB)]
-    internal class En_GB : En
+    internal class En_GB
     {
-        public override string[] PhoneNumberFormat
+        public virtual string[] PhoneNumberFormat
         {
             get
             {

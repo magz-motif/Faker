@@ -1,16 +1,16 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.es)]
     internal class Es : En
     {
-        public override string Title { get { return "Spanish"; } }
+        public override string[] Title { get { return new[] { "Spanish" }; } }
 
         #region Geography
         public override string[] CityPrefix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                  "Parla",
                                 "Telde",
                                 "Baracaldo",
@@ -140,14 +140,14 @@
                                 "Reus",
                                 "Calahorra",
                                 "Inca" };
-            }   
+            }
         }
 
         public override string[] Country
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Afganistán",
                                     "Albania",
                                     "Argelia",
@@ -327,30 +327,30 @@
                                     "Vietnam",
                                     "Yemen",
                                     "Zambia",
-                                    "Zimbabwe"            
+                                    "Zimbabwe"
                 };
-            }   
+            }
         }
 
         public override string[] BuildingNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     " s/n.",
                                     ", #",
                                     ", ##",
                                     " #",
-                                    " ##"             
+                                    " ##"
                 };
-            }   
+            }
         }
 
         public override string[] StreetSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Aldea",
                                     "Apartamento",
                                     "Arrabal",
@@ -420,16 +420,16 @@
                                     "Travesía",
                                     "Urbanización",
                                     "Vía",
-                                    "Vía Pública"          
+                                    "Vía Pública"
                 };
-            } 
+            }
         }
 
         public override string[] SecondaryStreetNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{SecondaryStreetName} ###"
                 };
             }
@@ -439,9 +439,9 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Esc.",
-                                    "Puerta"           
+                                    "Puerta"
                 };
             }
         }
@@ -450,30 +450,30 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "#{StreetSuffix} @{Name.GetFirstName}",
-                                   "#{StreetSuffix} @{Name.GetFirstName} @{Name.GetLastName}"           
+                                   "#{StreetSuffix} @{Name.GetFirstName} @{Name.GetLastName}"
                 };
-            }   
+            }
         }
 
         public override string[] StreetAddressFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "@{Address.GetStreetName}#{BuildingNumberFormat}",
-                                    "@{Address.GetStreetName}#{BuildingNumberFormat} @{Address.GetSecondStreetAddress}"          
+                                    "@{Address.GetStreetName}#{BuildingNumberFormat} @{Address.GetSecondStreetAddress}"
                 };
-            }   
+            }
         }
 
         public override string[] PostCode
         {
             get
             {
-                return new[] { 
-                                    "#####"        
+                return new[] {
+                                    "#####"
                 };
             }
         }
@@ -482,7 +482,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Andalucía",
                                     "Aragón",
                                     "Principado de Asturias",
@@ -499,7 +499,7 @@
                                     "Comunidad de Madrid",
                                     "Navarra",
                                     "País Vasco",
-                                    "Región de Murcia"       
+                                    "Región de Murcia"
                 };
             }
         }
@@ -508,7 +508,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "And",
                                     "Ara",
                                     "Ast",
@@ -525,7 +525,7 @@
                                     "Mad",
                                     "Nav",
                                     "Vas",
-                                    "Mur"      
+                                    "Mur"
                 };
             }
         }
@@ -534,7 +534,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Pacífico/Midway",
                                     "Pacífico/Pago_Pago",
                                     "Pacífico/Honolulu",
@@ -677,7 +677,7 @@
                                     "Pacífico/Auckland",
                                     "Pacífico/Tongatapu",
                                     "Pacífico/Fakaofo",
-                                    "Pacífico/Apia"    
+                                    "Pacífico/Apia"
                 };
             }
         }
@@ -686,8 +686,8 @@
         {
             get
             {
-                return new[] { 
-                                    "#{CityPrefix}"      
+                return new[] {
+                                    "#{CityPrefix}"
                 };
             }
         }
@@ -698,11 +698,11 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "S.L.",
                                     "e Hijos",
                                     "S.A.",
-                                    "Hermanos"      
+                                    "Hermanos"
                 };
             }
         }
@@ -711,7 +711,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "habilidad",
                                       "acceso",
                                       "adaptador",
@@ -804,16 +804,16 @@
                                       "caja de herramientas",
                                       "utilización",
                                       "website",
-                                      "fuerza de trabajo"    
+                                      "fuerza de trabajo"
                 };
             }
         }
 
-        public override string[] CompanyDescriptor
+        public string[] CompanyDescriptor
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "24 horas",
                                       "24/7",
                                       "3rd generación",
@@ -894,16 +894,16 @@
                                       "valor añadido",
                                       "vía web",
                                       "defectos cero",
-                                      "tolerancia cero"      
+                                      "tolerancia cero"
                 };
             }
         }
 
-        public override string[] CompanyAdjective
+        public string[] CompanyAdjective
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "Adaptativo",
                                       "Avanzado",
                                       "Asimilado",
@@ -988,20 +988,20 @@
                                       "Amigable",
                                       "Versatil",
                                       "Virtual",
-                                      "Visionario"    
+                                      "Visionario"
                 };
             }
         }
 
-        public override string[] CompanyNameFormat
+        public string[] CompanyNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "@{Name.GetLastName} #{CompanySuffix}",
                                     "@{Name.GetLastName} y #{Name.GetLastName}",
                                     "@{Name.GetLastName} #{Name.GetLastName} #{CompanySuffix}",
-                                    "@{Name.GetLastName}, #{Name.GetLastName} y #{Name.GetLastName} Asociados"    
+                                    "@{Name.GetLastName}, #{Name.GetLastName} y #{Name.GetLastName} Asociados"
                 };
             }
         }
@@ -1012,12 +1012,12 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "com",
                                     "es",
                                     "info",
                                     "com.es",
-                                    "org"    
+                                    "org"
                 };
             }
         }
@@ -1028,7 +1028,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Adán",
                                     "Agustín",
                                     "Alberto",
@@ -1240,7 +1240,7 @@
                                     "Verónica",
                                     "Victoria",
                                     "Virginia",
-                                    "Yolanda"     
+                                    "Yolanda"
                 };
             }
         }
@@ -1249,7 +1249,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Abeyta",
                                     "Abrego",
                                     "Abreu",
@@ -1887,7 +1887,7 @@
                                     "Zayas",
                                     "Zelaya",
                                     "Zepeda",
-                                    "Zúñiga"     
+                                    "Zúñiga"
                 };
             }
         }
@@ -1896,19 +1896,19 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Sr.",
                                     "Sra.",
-                                    "Sta."  
+                                    "Sta."
                 };
             }
         }
 
-        public override string[] NameSuffix
+        public string[] NameSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Jr.",
                                     "Sr.",
                                     "I",
@@ -1919,7 +1919,7 @@
                                     "MD",
                                     "DDS",
                                     "PhD",
-                                    "DVM"   
+                                    "DVM"
                 };
             }
         }
@@ -1928,19 +1928,19 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{NamePrefix} @{Name.GetFirstName} @{Name.GetLastName} #{NameSuffix}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
-                                    "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}"     
+                                    "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}"
                 };
             }
         }
         #endregion
 
         #region PhoneNumber
-        public override string[] PhoneNumberFormat
+        public string[] PhoneNumberFormat
         {
             get
             {

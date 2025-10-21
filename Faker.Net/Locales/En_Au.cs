@@ -1,9 +1,22 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
-    [Locale(LocaleType.en_AU)]
-    internal class En_Au : En
+    public interface ILocaleProvider
     {
-        public override string[] FirstName
+        string[] FirstName { get; }
+        string[] LastName { get; }
+        string[] CompanySuffix { get; }
+        string[] DomainSuffix { get; }
+        string[] StateAbbr { get; }
+        string[] State { get; }
+        string[] PostCode { get; }
+        string[] StreetSuffix { get; }
+        string[] PhoneNumberFormat { get; }
+    }
+
+    [Locale(LocaleType.en_AU)]
+    internal class En_Au : ILocaleProvider
+    {
+        public virtual string[] FirstName
         {
             get
             {
@@ -211,7 +224,7 @@
             }
         }
 
-        public override string[] LastName
+        public virtual string[] LastName
         {
             get
             {
@@ -505,7 +518,7 @@
             }
         }
 
-        public override string[] CompanySuffix
+        public virtual string[] CompanySuffix
         {
             get
             {
@@ -519,7 +532,7 @@
             }
         }
 
-        public override string[] DomainSuffix
+        public virtual string[] DomainSuffix
         {
             get
             {
@@ -533,7 +546,7 @@
             }
         }
 
-        public override string[] StateAbbr
+        public virtual string[] StateAbbr
         {
             get
             {
@@ -549,7 +562,7 @@
             }
         }
 
-        public override string[] State
+        public virtual string[] State
         {
             get
             {
@@ -565,7 +578,7 @@
             }
         }
 
-        public override string[] PostCode
+        public virtual string[] PostCode
         {
             get
             {
@@ -580,7 +593,7 @@
             }
         }
 
-        public override string[] StreetSuffix
+        public virtual string[] StreetSuffix
         {
             get
             {
@@ -625,7 +638,7 @@
             }
         }
 
-        public override string[] PhoneNumberFormat
+        public virtual string[] PhoneNumberFormat
         {
             get
             {
