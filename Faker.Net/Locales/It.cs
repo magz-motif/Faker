@@ -1,5 +1,35 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
+    [Locale(LocaleType.en)]
+    internal class En
+    {
+        public virtual string Title { get { return "English"; } }
+        public virtual string[] CityPrefix { get { return new string[0]; } }
+        public virtual string[] CitySuffix { get { return new string[0]; } }
+        public virtual string[] Country { get { return new string[0]; } }
+        public virtual string[] BuildingNumberFormat { get { return new string[0]; } }
+        public virtual string[] StreetSuffix { get { return new string[0]; } }
+        public virtual string[] SecondaryStreetNameFormat { get { return new string[0]; } }
+        public virtual string[] PostCode { get { return new string[0]; } }
+        public virtual string[] State { get { return new string[0]; } }
+        public virtual string[] StateAbbr { get { return new string[0]; } }
+        public virtual string[] CityNameFormat { get { return new string[0]; } }
+        public virtual string[] StreetNameFormat { get { return new string[0]; } }
+        public virtual string[] StreetAddressFormat { get { return new string[0]; } }
+        public virtual string[] CompanySuffix { get { return new string[0]; } }
+        public virtual string[] CompanyNoun { get { return new string[0]; } }
+        public virtual string[] CompanyAdjective { get { return new string[0]; } }
+        public virtual string[] CompanyDescriptor { get { return new string[0]; } }
+        public virtual string[] CompanyNameFormat { get { return new string[0]; } }
+        public virtual string[] FreeEmailDomain { get { return new string[0]; } }
+        public virtual string[] DomainSuffix { get { return new string[0]; } }
+        public virtual string[] FirstName { get { return new string[0]; } }
+        public virtual string[] LastName { get { return new string[0]; } }
+        public virtual string[] NamePrefix { get { return new string[0]; } }
+        public virtual string[] NameFormat { get { return new string[0]; } }
+        public virtual string[] PhoneNumberFormat { get { return new string[0]; } }
+    }
+
     [Locale(LocaleType.it)]
     internal class It : En
     {
@@ -10,7 +40,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "San",
                                     "Borgo",
                                     "Sesto",
@@ -24,7 +54,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "a mare",
                                     "lido",
                                     "ligure",
@@ -45,7 +75,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Afghanistan",
                                 "Albania",
                                 "Algeria",
@@ -295,7 +325,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "###",
                                     "##",
                                     "#"
@@ -307,7 +337,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Piazza",
                                     "Strada",
                                     "Via",
@@ -323,7 +353,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "Appartamento ##",
                                     "Piano #"
                 };
@@ -334,7 +364,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#####"
                 };
             }
@@ -344,7 +374,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "Agrigento",
                                     "Alessandria",
                                     "Ancona",
@@ -463,7 +493,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "AG",
                                     "AL",
                                     "AN",
@@ -582,7 +612,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{CityPrefix} @{Name.GetFirstName} #{CitySuffix}",
                                     "#{CityPrefix} @{Name.GetFirstName}",
                                     "@{Name.GetFirstName} #{CitySuffix}",
@@ -595,7 +625,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{StreetSuffix} @{Name.GetFirstName}",
                                     "#{StreetSuffix} @{Name.GetLastName}"
                 };
@@ -606,7 +636,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "@{Address.GetStreetName} #{BuildingNumberFormat}"
                 };
             }
@@ -618,7 +648,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "SPA",
                                     "e figli",
                                     "Group",
@@ -631,7 +661,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Abilità",
                                   "Access",
                                   "Adattatore",
@@ -729,7 +759,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                   "24 ore",
                                   "24/7",
                                   "terza generazione",
@@ -808,7 +838,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "adattiva",
                                   "avanzata",
                                   "migliorata",
@@ -874,7 +904,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "@{Name.GetLastName} #{CompanySuffix}",
                                      "@{Name.GetLastName}-@{Name.GetLastName} #{CompanySuffix}",
                                      "@{Name.GetLastName}, @{Name.GetLastName} e @{Name.GetLastName} #{CompanySuffix}"
@@ -888,7 +918,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "gmail.com",
                                     "yahoo.com",
                                     "hotmail.com",
@@ -903,7 +933,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "com",
                                     "com",
                                     "com",
@@ -922,7 +952,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "Aaron",
                                     "Akira",
                                     "Alberto",
@@ -1285,7 +1315,7 @@
                                     "Violante",
                                     "Vitalba",
                                     "Zelida"
-                };  
+                };
             }
         }
 
@@ -1293,7 +1323,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Amato",
                                     "Barbieri",
                                     "Barone",
@@ -1402,7 +1432,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Sig.",
                                     "Dott.",
                                     "Dr.",
@@ -1415,7 +1445,7 @@
         {
             get
             {
-                return new[] {                     
+                return new[] {
                                     "{0.8}@{Name.GetFirstName} @{Name.GetLastName}",
                                     "#{NamePrefix} @{Name.GetFirstName} @{Name.GetLastName}"
                 };
@@ -1428,7 +1458,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "+## ### ## ## ####",
                                     "+## ## #######",
                                     "+## ## ########",

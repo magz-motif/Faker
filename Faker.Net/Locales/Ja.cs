@@ -1,7 +1,25 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
+    // Abstract base class defining the contract
+    internal abstract class LocaleBase
+    {
+        public abstract string Title { get; }
+        public abstract string[] PostCode { get; }
+        public abstract string[] State { get; }
+        public abstract string[] StateAbbr { get; }
+        public abstract string[] CityPrefix { get; }
+        public abstract string[] CitySuffix { get; }
+        public abstract string[] CityNameFormat { get; }
+        public abstract string[] StreetNameFormat { get; }
+        public abstract bool HasFullStreetAddress { get; }
+        public abstract string[] PhoneNumberFormat { get; }
+        public abstract string[] LastName { get; }
+        public abstract string[] FirstName { get; }
+        public abstract string[] NameFormat { get; }
+    }
+
     [Locale(LocaleType.ja)]
-    internal class Ja : En
+    internal class Ja : LocaleBase
     {
         public override string Title { get { return "Japanese"; } }
 
@@ -10,7 +28,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "###-####"
                 };
             }
@@ -20,7 +38,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "北海道",
                                     "青森県",
                                     "岩手県",
@@ -76,7 +94,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "1",
                                     "2",
                                     "3",
@@ -132,7 +150,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "北",
                                     "東",
                                     "西",
@@ -148,7 +166,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "市",
                                     "区",
                                     "町",
@@ -161,7 +179,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{CityPrefix}@{Name.GetLastName}#{CitySuffix}",
                                     "@{Name.GetFirstName}#{CitySuffix}",
                                     "#{CityPrefix}@{Name.GetLastName}#{CitySuffix}",
@@ -174,7 +192,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "@{Name.GetLastName}#{StreetSuffix}",
                                      "@{Name.GetLastName}#{StreetSuffix}"
                 };
@@ -195,7 +213,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "0####-#-####",
                                     "0###-##-####",
                                     "0##-###-####",
@@ -210,7 +228,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                      "佐藤",
                                     "鈴木",
                                     "高橋",
@@ -239,7 +257,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "大翔",
                                     "蓮",
                                     "颯太",
@@ -269,7 +287,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "@{Name.GetLastName} @{Name.GetFirstName}"
                 };
             }

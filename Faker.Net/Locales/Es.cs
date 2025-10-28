@@ -1,16 +1,16 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.es)]
-    internal class Es : En
+    internal class Es
     {
-        public override string Title { get { return "Spanish"; } }
+        public virtual string Title { get { return "Spanish"; } }
 
         #region Geography
-        public override string[] CityPrefix
+        public virtual string[] CityPrefix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                  "Parla",
                                 "Telde",
                                 "Baracaldo",
@@ -140,14 +140,14 @@
                                 "Reus",
                                 "Calahorra",
                                 "Inca" };
-            }   
+            }
         }
 
-        public override string[] Country
+        public virtual string[] Country
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Afganistán",
                                     "Albania",
                                     "Argelia",
@@ -327,30 +327,30 @@
                                     "Vietnam",
                                     "Yemen",
                                     "Zambia",
-                                    "Zimbabwe"            
+                                    "Zimbabwe"
                 };
-            }   
+            }
         }
 
-        public override string[] BuildingNumberFormat
+        public virtual string[] BuildingNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     " s/n.",
                                     ", #",
                                     ", ##",
                                     " #",
-                                    " ##"             
+                                    " ##"
                 };
-            }   
+            }
         }
 
-        public override string[] StreetSuffix
+        public virtual string[] StreetSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Aldea",
                                     "Apartamento",
                                     "Arrabal",
@@ -420,69 +420,69 @@
                                     "Travesía",
                                     "Urbanización",
                                     "Vía",
-                                    "Vía Pública"          
+                                    "Vía Pública"
                 };
-            } 
+            }
         }
 
-        public override string[] SecondaryStreetNameFormat
+        public virtual string[] SecondaryStreetNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{SecondaryStreetName} ###"
                 };
             }
         }
 
-        public override string[] SecondaryStreetName
+        public virtual string[] SecondaryStreetName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Esc.",
-                                    "Puerta"           
+                                    "Puerta"
                 };
             }
         }
 
-        public override string[] StreetNameFormat
+        public virtual string[] StreetNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "#{StreetSuffix} @{Name.GetFirstName}",
-                                   "#{StreetSuffix} @{Name.GetFirstName} @{Name.GetLastName}"           
-                };
-            }   
-        }
-
-        public override string[] StreetAddressFormat
-        {
-            get
-            {
-                return new[] { 
-                                    "@{Address.GetStreetName}#{BuildingNumberFormat}",
-                                    "@{Address.GetStreetName}#{BuildingNumberFormat} @{Address.GetSecondStreetAddress}"          
-                };
-            }   
-        }
-
-        public override string[] PostCode
-        {
-            get
-            {
-                return new[] { 
-                                    "#####"        
+                                   "#{StreetSuffix} @{Name.GetFirstName} @{Name.GetLastName}"
                 };
             }
         }
 
-        public override string[] State
+        public virtual string[] StreetAddressFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
+                                    "@{Address.GetStreetName}#{BuildingNumberFormat}",
+                                    "@{Address.GetStreetName}#{BuildingNumberFormat} @{Address.GetSecondStreetAddress}"
+                };
+            }
+        }
+
+        public virtual string[] PostCode
+        {
+            get
+            {
+                return new[] {
+                                    "#####"
+                };
+            }
+        }
+
+        public virtual string[] State
+        {
+            get
+            {
+                return new[] {
                                     "Andalucía",
                                     "Aragón",
                                     "Principado de Asturias",
@@ -499,16 +499,16 @@
                                     "Comunidad de Madrid",
                                     "Navarra",
                                     "País Vasco",
-                                    "Región de Murcia"       
+                                    "Región de Murcia"
                 };
             }
         }
 
-        public override string[] StateAbbr
+        public virtual string[] StateAbbr
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "And",
                                     "Ara",
                                     "Ast",
@@ -525,16 +525,16 @@
                                     "Mad",
                                     "Nav",
                                     "Vas",
-                                    "Mur"      
+                                    "Mur"
                 };
             }
         }
 
-        public override string[] TimeZone
+        public virtual string[] TimeZone
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Pacífico/Midway",
                                     "Pacífico/Pago_Pago",
                                     "Pacífico/Honolulu",
@@ -677,41 +677,41 @@
                                     "Pacífico/Auckland",
                                     "Pacífico/Tongatapu",
                                     "Pacífico/Fakaofo",
-                                    "Pacífico/Apia"    
+                                    "Pacífico/Apia"
                 };
             }
         }
 
-        public override string[] CityNameFormat
+        public virtual string[] CityNameFormat
         {
             get
             {
-                return new[] { 
-                                    "#{CityPrefix}"      
+                return new[] {
+                                    "#{CityPrefix}"
                 };
             }
         }
         #endregion
 
         #region Company
-        public override string[] CompanySuffix
+        public virtual string[] CompanySuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "S.L.",
                                     "e Hijos",
                                     "S.A.",
-                                    "Hermanos"      
+                                    "Hermanos"
                 };
             }
         }
 
-        public override string[] CompanyNoun
+        public virtual string[] CompanyNoun
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "habilidad",
                                       "acceso",
                                       "adaptador",
@@ -804,16 +804,16 @@
                                       "caja de herramientas",
                                       "utilización",
                                       "website",
-                                      "fuerza de trabajo"    
+                                      "fuerza de trabajo"
                 };
             }
         }
 
-        public override string[] CompanyDescriptor
+        public virtual string[] CompanyDescriptor
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "24 horas",
                                       "24/7",
                                       "3rd generación",
@@ -894,16 +894,16 @@
                                       "valor añadido",
                                       "vía web",
                                       "defectos cero",
-                                      "tolerancia cero"      
+                                      "tolerancia cero"
                 };
             }
         }
 
-        public override string[] CompanyAdjective
+        public virtual string[] CompanyAdjective
         {
             get
             {
-                return new[] { 
+                return new[] {
                                       "Adaptativo",
                                       "Avanzado",
                                       "Asimilado",
@@ -988,47 +988,47 @@
                                       "Amigable",
                                       "Versatil",
                                       "Virtual",
-                                      "Visionario"    
+                                      "Visionario"
                 };
             }
         }
 
-        public override string[] CompanyNameFormat
+        public virtual string[] CompanyNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "@{Name.GetLastName} #{CompanySuffix}",
                                     "@{Name.GetLastName} y #{Name.GetLastName}",
                                     "@{Name.GetLastName} #{Name.GetLastName} #{CompanySuffix}",
-                                    "@{Name.GetLastName}, #{Name.GetLastName} y #{Name.GetLastName} Asociados"    
+                                    "@{Name.GetLastName}, #{Name.GetLastName} y #{Name.GetLastName} Asociados"
                 };
             }
         }
         #endregion
 
         #region Internet
-        public override string[] DomainSuffix
+        public virtual string[] DomainSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "com",
                                     "es",
                                     "info",
                                     "com.es",
-                                    "org"    
+                                    "org"
                 };
             }
         }
         #endregion
 
         #region Name
-        public override string[] FirstName
+        public virtual string[] FirstName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Adán",
                                     "Agustín",
                                     "Alberto",
@@ -1240,16 +1240,16 @@
                                     "Verónica",
                                     "Victoria",
                                     "Virginia",
-                                    "Yolanda"     
+                                    "Yolanda"
                 };
             }
         }
 
-        public override string[] LastName
+        public virtual string[] LastName
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Abeyta",
                                     "Abrego",
                                     "Abreu",
@@ -1887,28 +1887,28 @@
                                     "Zayas",
                                     "Zelaya",
                                     "Zepeda",
-                                    "Zúñiga"     
+                                    "Zúñiga"
                 };
             }
         }
 
-        public override string[] NamePrefix
+        public virtual string[] NamePrefix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Sr.",
                                     "Sra.",
-                                    "Sta."  
+                                    "Sta."
                 };
             }
         }
 
-        public override string[] NameSuffix
+        public virtual string[] NameSuffix
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Jr.",
                                     "Sr.",
                                     "I",
@@ -1919,28 +1919,28 @@
                                     "MD",
                                     "DDS",
                                     "PhD",
-                                    "DVM"   
+                                    "DVM"
                 };
             }
         }
 
-        public override string[] NameFormat
+        public virtual string[] NameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "#{NamePrefix} @{Name.GetFirstName} @{Name.GetLastName} #{NameSuffix}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
                                     "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}",
-                                    "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}"     
+                                    "@{Name.GetFirstName} @{Name.GetLastName} @{Name.GetLastName}"
                 };
             }
         }
         #endregion
 
         #region PhoneNumber
-        public override string[] PhoneNumberFormat
+        public virtual string[] PhoneNumberFormat
         {
             get
             {
