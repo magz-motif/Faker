@@ -1,20 +1,20 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.fr)]
     internal class Fr : En
     {
-        public override string Title { get { return "French"; } }
+        public override string[] Title { get { return new[] { "French" }; } }
 
         #region Address
         public override string[] BuildingNumberFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "####",
                                     "###",
                                     "##",
-                                    "#"            
+                                    "#"
                 };
             }
         }
@@ -23,7 +23,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Allée, Voie",
                                     "Rue",
                                     "Avenue",
@@ -31,7 +31,7 @@
                                     "Quai",
                                     "Passage",
                                     "Impasse",
-                                    "Place"            
+                                    "Place"
                 };
             }
         }
@@ -40,9 +40,9 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Apt. ###",
-                                "# étage"         
+                                "# étage"
                 };
             }
         }
@@ -51,8 +51,8 @@
         {
             get
             {
-                return new[] { 
-                                    "#####"         
+                return new[] {
+                                    "#####"
                 };
             }
         }
@@ -61,7 +61,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "Alsace",
                                     "Aquitaine",
                                     "Auvergne",
@@ -83,7 +83,7 @@
                                     "Picardie",
                                     "Poitou-Charentes",
                                     "Provence-Alpes-Côte d'Azur",
-                                    "Rhône-Alpes"         
+                                    "Rhône-Alpes"
                 };
             }
         }
@@ -92,7 +92,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Paris",
                                 "Marseille",
                                 "Lyon",
@@ -192,7 +192,7 @@
                                 "Villejuif",
                                 "Hyères",
                                 "Beauvais",
-                                "Cholet"           
+                                "Cholet"
                 };
             }
         }
@@ -209,7 +209,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "de l'Abbaye",
                                     "Adolphe Mille",
                                     "d'Alésia",
@@ -287,7 +287,7 @@
             }
         }
 
-        public override string[] StreetAddressFormat
+        public string[] StreetAddressFormat
         {
             get
             {
@@ -301,7 +301,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                     "SARL",
                     "SA",
                     "EURL",
@@ -313,11 +313,11 @@
             }
         }
 
-        public override string[] CompanyAdjective
+        public string[] CompanyAdjective
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "Adaptive",
                                   "Advanced",
                                   "Ameliorated",
@@ -417,16 +417,16 @@
                                   "Versatile",
                                   "Virtual",
                                   "Visionary",
-                                  "Vision-oriented"      
+                                  "Vision-oriented"
                 };
             }
         }
 
-        public override string[] CompanyDescriptor
+        public string[] CompanyDescriptor
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "24 hour",
                                   "24/7",
                                   "3rd generation",
@@ -527,16 +527,16 @@
                                   "well-modulated",
                                   "zero administration",
                                   "zero defect",
-                                  "zero tolerance"       
+                                  "zero tolerance"
                 };
             }
         }
 
-        public override string[] CompanyNoun
+        public string[] CompanyNoun
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "ability",
                                   "access",
                                   "adapter",
@@ -640,18 +640,18 @@
                                   "toolset",
                                   "utilisation",
                                   "website",
-                                  "workforce"       
+                                  "workforce"
                 };
             }
         }
 
-        public override string[] CompanyNameFormat
+        public string[] CompanyNameFormat
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "@{Name.GetLastName} #{CompanySuffix}",
-                                   "@{Name.GetLastName} et @{Name.GetLastName}"      
+                                   "@{Name.GetLastName} et @{Name.GetLastName}"
                 };
             }
         }
@@ -662,10 +662,10 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                    "gmail.com",
                                     "yahoo.fr",
-                                    "hotmail.fr"     
+                                    "hotmail.fr"
                 };
             }
         }
@@ -674,14 +674,14 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                        "com",
                                         "fr",
                                         "eu",
                                         "info",
                                         "name",
                                         "net",
-                                        "org"       
+                                        "org"
                 };
             }
         }
@@ -692,7 +692,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Enzo",
                                 "Lucas",
                                 "Mathis",
@@ -790,7 +790,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                 "Martin",
                                 "Bernard",
                                 "Dubois",
@@ -949,7 +949,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "M",
                                     "Mme",
                                     "Mlle",
@@ -963,10 +963,10 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "{0.8}{FirstName} {LastName}",
-                                    "#{NamePrefix} {FirstName} {LastName}"                                    
-                };  
+                                    "#{NamePrefix} {FirstName} {LastName}"
+                };
             }
         }
         #endregion
@@ -976,7 +976,7 @@
         {
             get
             {
-                return new[] { 
+                return new[] {
                                     "01########",
                                     "02########",
                                     "03########",

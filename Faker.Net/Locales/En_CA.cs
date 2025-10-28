@@ -1,19 +1,19 @@
-﻿namespace Faker.Locales
+namespace Faker.Locales
 {
     [Locale(LocaleType.en_CA)]
-    internal class En_CA : En
+    internal class En_CA
     {
-        public override string[] PostCode
+        public virtual string[] PostCode
         {
             get
             {
                 // C# doesn't offer an elegant way to use regex generating the random data.
                 // Need to find an nice way to do that without referring to 3rd party library
-                return base.PostCode;
+                return new[] { "?#? #?#", "#?# #?#" }; // Canadian postal code format
             }
         }
 
-        public override string[] State
+        public virtual string[] State
         {
             get
             {
@@ -34,7 +34,7 @@
             }
         }
 
-        public override string[] StateAbbr
+        public virtual string[] StateAbbr
         {
             get
             {
@@ -55,7 +55,7 @@
             }
         }
 
-        public override string[] DomainSuffix
+        public virtual string[] DomainSuffix
         {
             get
             {
@@ -70,7 +70,7 @@
             }
         }
 
-        public override string[] PhoneNumberFormat
+        public virtual string[] PhoneNumberFormat
         {
             get
             {
