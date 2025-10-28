@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|z:\\development\\transforms\\fakerupdated\\faker\\faker.net.test\\addresstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|solutionrelative:faker.net.test\\addresstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|z:\\development\\transforms\\fakerupdated\\faker\\faker.net.test\\localetest\\localefactorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|solutionrelative:faker.net.test\\localetest\\localefactorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E1708F-61CD-4A67-B1D2-7D32EEF78C4E}|Faker.Net\\Faker.Net.csproj|z:\\development\\transforms\\fakerupdated\\faker\\faker.net\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E1708F-61CD-4A67-B1D2-7D32EEF78C4E}|Faker.Net\\Faker.Net.csproj|solutionrelative:faker.net\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|z:\\development\\transforms\\fakerupdated\\faker\\faker.net.test\\randomtest\\randomfactorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C016D290-EA91-4D15-B50C-D155038D8E9F}|Faker.Net.Test\\Faker.Net.Test.csproj|solutionrelative:faker.net.test\\randomtest\\randomfactorytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e2a55d0c-91c1-4be2-9005-24d124232b4f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LocaleFactoryTest.cs",
+              "DocumentMoniker": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\LocaleTest\\LocaleFactoryTest.cs",
+              "RelativeDocumentMoniker": "Faker.Net.Test\\LocaleTest\\LocaleFactoryTest.cs",
+              "ToolTip": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\LocaleTest\\LocaleFactoryTest.cs",
+              "RelativeToolTip": "Faker.Net.Test\\LocaleTest\\LocaleFactoryTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:09:19.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddressTests.cs",
+              "DocumentMoniker": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\AddressTests.cs",
+              "RelativeDocumentMoniker": "Faker.Net.Test\\AddressTests.cs",
+              "ToolTip": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\AddressTests.cs",
+              "RelativeToolTip": "Faker.Net.Test\\AddressTests.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:07:32.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Address.cs",
+              "DocumentMoniker": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net\\Address.cs",
+              "RelativeDocumentMoniker": "Faker.Net\\Address.cs",
+              "ToolTip": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net\\Address.cs",
+              "RelativeToolTip": "Faker.Net\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:06:22.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RandomFactoryTest.cs",
+              "DocumentMoniker": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\RandomTest\\RandomFactoryTest.cs",
+              "RelativeDocumentMoniker": "Faker.Net.Test\\RandomTest\\RandomFactoryTest.cs",
+              "ToolTip": "Z:\\Development\\transforms\\FakerUpdated\\Faker\\Faker.Net.Test\\RandomTest\\RandomFactoryTest.cs",
+              "RelativeToolTip": "Faker.Net.Test\\RandomTest\\RandomFactoryTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:05:38.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
